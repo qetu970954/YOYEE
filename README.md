@@ -6,6 +6,7 @@ New stuff goes on top. What I did. Where I got stuck. What’s next. Link notes 
 
 **Format:** `YYYYMMDD: Do the thing`
 
+- 20261206: GPIO reads or sets a pin's logic level; I²C exchanges data over SCL and SDA; pin mux selects which controller is connected to each physical pin.
 - 20261120: Read Course 1, sections 5–6. Linux kernel, init, root filesystem. Next up: BusyBox lab.
 - 20261116: U-Boot lab done. Set up U-Boot for the BeagleBone Black. Boot ROM → MLO/SPL → `u-boot.img`. Used TFTP.
 - 20261115: Read Course 1, sections 3–4. U-Boot, ARM exception levels (EL0–EL3), TF-A/ATF. Got stuck setting up the boot microSD card.
